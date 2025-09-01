@@ -1,0 +1,8 @@
+package mk.finki.ukim.mk.lab.model.exceptions;
+
+public class NotFoundException extends RuntimeException{
+    public NotFoundException() {
+        super("Not found exception.");
+    }
+
+}
